@@ -30,7 +30,9 @@ marco.carini@onera.fr<br>
 CODA 2026.09
 
 ## Basic Algorithm:  
-Cell-centred FV decoupled steady solver ; Roe-scheme for convective fluxes.
+Cell-centred FV decoupled steady solver<br>
+Roe-scheme for convective fluxes<br>
+GMRES for time-integration
 
 ## Turbulence Model:  
 SA-neg
@@ -63,7 +65,7 @@ Unstructured using TRex for prismatic layer generation and voxel elsewhere.
 50137506 MEDIUM (NOMINAL)<br>
 
 ## Miscellaneous:  
-Insert any other information about the grids or solution procedure(s) used for Case 2.1 here
+Grid refinement only affects unstructured surface mesh without modyfing near-wall mesh size
 
 # "TYPICAL" SOLUTION PERFORMANCE INFORMATION 
 ## Grid size:
