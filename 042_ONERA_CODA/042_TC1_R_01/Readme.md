@@ -13,16 +13,16 @@ This folder contains the following files submitted for Test Case 1:
 # PARTICIPANT INFO:
 
 # Name(s) and Organization(s):
-Thomas Renaud, Aerodynamics, Aeroelasticity and Acoustics Dept., Civil Aircraft Unit, ONERA
-Marco Carini, Aerodynamics, Aeroelasticity and Acoustics Dept., Civil Aircraft Unit, ONERA
+Thomas Renaud, Aerodynamics, Aeroelasticity and Acoustics Dept., Civil Aircraft Unit, ONERA<br>
+Marco Carini, Aerodynamics, Aeroelasticity and Acoustics Dept., Civil Aircraft Unit, ONERA<br>
 
 ## Primary Email:  
-thomas.renaud@onera.fr
-marco.carini@onera.fr
+thomas.renaud@onera.fr<br>
+marco.carini@onera.fr<br>
 
 ## Primary Phone:  
-+33 1 46 73 42 30
-+33 1 46 73 51 12
++33 1 46 73 42 30<br>
++33 1 46 73 51 12<br>
 
 ## Address:  
 8 Rue des Vertugadins, 92190 Meudon, France
@@ -56,18 +56,18 @@ Pointwise 2025.1.1 & 2026.1.1
 Unstructured using TRex for prismatic layer generation and voxel elsewhere. 
 
 ## Number of Total Nodes:  
-9378774  COARSE
-16832559 MIDCOARSE
-25307511 MEDIUM
-46223742 MIDFINE (NOMINAL)
-72069833 FINE
+9378774  COARSE<br>
+16832559 MIDCOARSE<br>
+25307511 MEDIUM<br>
+46223742 MIDFINE (NOMINAL)<br>
+72069833 FINE<br>
 
 ## Number of Total Cells:
-21175779 COARSE
-38181719 MIDCOARSE
-57078289 MEDIUM
-104952941 MIDFINE (NOMINAL)
-162989295 FINE
+21175779 COARSE<br>
+38181719 MIDCOARSE<br>
+57078289 MEDIUM<br>
+104952941 MIDFINE (NOMINAL)<br>
+162989295 FINE<br>
 
 ## Miscellaneous:  
 Insert any other information about the grids or solution procedure(s) used for Case 2.1 here
