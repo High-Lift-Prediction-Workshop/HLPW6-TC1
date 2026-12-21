@@ -1,0 +1,126 @@
+#+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+#
+#   HLPW-6 Force/Moment Grid Convergence DATA SUBMITTAL FORM for Test Case 1, March 3rd 2026, RevNew
+#   Author: Siemens Digital Industries Software
+#   Solver: Simcenter STAR-CCM+ 2606
+#   Mesh Family: Simcenter STAR-CCM+ QPR1 Mesh (self-generated)
+#   Turbulence Model: SST (with a1=1.0)
+#
+#
+#       NOMENCLATURE:
+#                  N:   Number of unknowns (grid points for node-centered code, grid cells for cell-centered code)
+#                 CL:	Coefficient of lift (total)
+#                 CD:	Coefficient of drag (total)
+#                 CM:	Coefficient of pitching moment (CMy) about moment reference center (MRC) (total)
+#                 DT:   nondimensional time step if run time-accurately (dt*U_freestream/MAC);
+#                         enter -1 if run in steady-state mode (non-time-accurately)
+#             TSTART:   if run time-accurately and averaged in time, this is the starting time when time-averaging
+#                       began = (time after run initiation)*U_freestream/MAC
+#               TAVG:   if run time-accurately and averaged in time, this is the averaging time =
+#                       (averaging time)*U_freestream/MAC
+#        The next four variables are optional, dependent on solver capability to output
+#                CLp:   pressure component of lift coefficient
+#                CLv:   viscous component of lift coefficient
+#                CDp:   pressure component of drag coefficient
+#                CDv:   viscous component of drag coefficient
+#
+#                MAC:   Mean aerodynamic chord = 30 inches
+#                MRC:   x = 34.8082 inches, y = 0.0 inches, z = 0 inches
+#
+#                XXX:   Participant ID (assigned by HLPW committee); e.g., 001, 020, 147
+#                TFG:   TFG the submission should fall under (e.g. R, S, A, H)
+#            DATASET:   Sequential number, should start at 01 for each participant and TFG
+
+#    E.g. TITLE field could be: 001_TC1_S_20 for the 20th submission by participant 1 to the scale resolving TFG
+#
+#    FLOW CONDITIONS:
+#            Angles of Attack: 10, 15, 20, 22.5, 25, 27.5, 30, 32.5, 35 deg
+#                 Mach Number: 0.20
+#             Reynolds Number: 3.55 million (based on MAC)
+#             Freestream Temp: 518.67 R
+#
+#              NOTES: 1. All numerical data fields can be free-formatted
+#                     2. Please use at least 5 decimal places in the numerical values for CL CD CM
+#                     3. If data are NOT provided, please fill data fields with a numerical value of "-999" 
+#                     4. If not converged to steady-state (i.e., if run with a scale-resolving simulation
+#                        or run time-accurately), give mean values of CL, CD, and CM
+#
+#+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+TITLE = "007_TC1_R_03"
+
+#                                                   <------ Optional ----->
+VARIABLES = "N" "CL" "CD" "CM" "DT" "TSTART" "TAVG" "CLp" "CLv" "CDp" "CDv"
+
+# The following section is for AoA = 10 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 10<math>0<\math>, grid convergence"
+      5379407    1.2130770    0.1560556   -0.1037053     -1     -999     -999     -999     -999    0.1487525    0.0073032
+     12099794    1.2308811    0.1561848   -0.1075194     -1     -999     -999     -999     -999    0.1483072    0.0078776
+     30254840    1.2390177    0.1551845   -0.1101338     -1     -999     -999     -999     -999    0.1468149    0.0083696
+     68926907    1.2408830    0.1545201   -0.1114215     -1     -999     -999     -999     -999    0.1459092    0.0086109
+    173119671    1.2429991    0.1539742   -0.1117945     -1     -999     -999     -999     -999    0.1451550    0.0088193
+
+# The following section is for AoA = 15 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 15<math>0<\math>, grid convergence"
+      5379407    1.5223296    0.2170530   -0.0765951     -1     -999     -999     -999     -999    0.2093813    0.0076717
+     12099794    1.5396830    0.2168446   -0.0799008     -1     -999     -999     -999     -999    0.2086029    0.0081861
+     30254840    1.5453360    0.2151691   -0.0802720     -1     -999     -999     -999     -999    0.2065419    0.0086272
+     68926907    1.5491167    0.2148453   -0.0816366     -1     -999     -999     -999     -999    0.2059334    0.0089118
+    173119671    1.5505421    0.2142361   -0.0812925     -1     -999     -999     -999     -999    0.2050793    0.0091568
+
+# The following section is for AoA = 20 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 20<math>0<\math>, grid convergence"
+      5379407    1.8024327    0.2895164   -0.0540493     -1     -999     -999     -999     -999    0.2818276    0.0076888
+     12099794    1.8303674    0.2910013   -0.0626517     -1     -999     -999     -999     -999    0.2827315    0.0082699
+     30254840    1.8426614    0.2904702   -0.0675141     -1     -999     -999     -999     -999    0.2816506    0.0088196
+     68926907    1.8482357    0.2905060   -0.0691772     -1     -999     -999     -999     -999    0.2813536    0.0091524
+    173119671    1.8492862    0.2898414   -0.0689624     -1     -999     -999     -999     -999    0.2804458    0.0093957
+
+# The following section is for AoA = 22.5 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 22.5<math>0<\math>, grid convergence"
+      5379407    1.9218195    0.3285887   -0.0412533     -1     -999     -999     -999     -999    0.3210468    0.0075419
+     12099794    1.9609011    0.3314145   -0.0531236     -1     -999     -999     -999     -999    0.3232511    0.0081634
+     30254840    1.9781089    0.3313424   -0.0587034     -1     -999     -999     -999     -999    0.3225930    0.0087494
+     68926907    1.9836519    0.3310601   -0.0599665     -1     -999     -999     -999     -999    0.3219707    0.0090893
+    173119671    1.9838330    0.3299304   -0.0597905     -1     -999     -999     -999     -999    0.3205849    0.0093454
+
+# The following section is for AoA = 25 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 25<math>0<\math>, grid convergence"
+      5379407    1.8792110    0.3840917   -0.0019830     -1     -999     -999     -999     -999    0.3772141    0.0068776
+     12099794    1.8941460    0.3824831   -0.0024470     -1     -999     -999     -999     -999    0.3750725    0.0074105
+     30254840    1.8795846    0.3803884    0.0064724     -1     -999     -999     -999     -999    0.3725865    0.0078019
+     68926907    2.1010553    0.3713907   -0.0497915     -1     -999     -999     -999     -999    0.3624550    0.0089356
+    173119671    2.1035856    0.3693976   -0.0513077     -1     -999     -999     -999     -999    0.3601555    0.0092421
+
+# The following section is for AoA = 27.5 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 27.5<math>0<\math>, grid convergence"
+      5379407    1.9572834    0.4244393    0.0115293     -1     -999     -999     -999     -999    0.4178345    0.0066048
+     12099794    1.9690307    0.4216783    0.0114138     -1     -999     -999     -999     -999    0.4145191    0.0071592
+     30254840    1.9597383    0.4193523    0.0191070     -1     -999     -999     -999     -999    0.4117878    0.0075645
+     68926907    1.9504183    0.4146160    0.0278617     -1     -999     -999     -999     -999    0.4068955    0.0077205
+    173119671    2.1896804    0.4053913   -0.0341971     -1     -999     -999     -999     -999    0.3964360    0.0089553
+
+# The following section is for AoA = 30 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 30<math>0<\math>, grid convergence"
+      5379407    2.0137271    0.4629781    0.0264521     -1     -999     -999     -999     -999    0.4567685    0.0062096
+     12099794    2.0369038    0.4611178    0.0236247     -1     -999     -999     -999     -999    0.4542841    0.0068336
+     30254840    2.0369193    0.4595584    0.0296614     -1     -999     -999     -999     -999    0.4522863    0.0072721
+     68926907    2.0341704    0.4567086    0.0345608     -1     -999     -999     -999     -999    0.4491911    0.0075175
+    173119671    2.0269023    0.4533475    0.0373194     -1     -999     -999     -999     -999    0.4456131    0.0077344
+
+# The following section is for AoA = 32.5 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 32.5<math>0<\math>, grid convergence"
+      5379407    1.8727548    0.5005739    0.0120739     -1     -999     -999     -999     -999    0.4950704    0.0055071
+     12099794    1.8486619    0.5035398   -0.0134596     -1     -999     -999     -999     -999    0.4974548    0.0060969
+     30254840    2.0919861    0.4988095    0.0431594     -1     -999     -999     -999     -999    0.4919141    0.0068954
+     68926907    2.0918858    0.4961916    0.0475928     -1     -999     -999     -999     -999    0.4890579    0.0071337
+    173119671    2.0864581    0.4927949    0.0519064     -1     -999     -999     -999     -999    0.4855329    0.0072620
+
+# The following section is for AoA = 35 deg:
+ZONE T="007 TC1 <greek>a<\greek> = 35<math>0<\math>, grid convergence"
+      5379407    1.6441588    0.6010494    0.0969599     -1     -999     -999     -999     -999    0.5950813    0.0042454
+     12099794    1.5993396    0.5923517    0.0929855     -1     -999     -999     -999     -999    0.5864455    0.0046182
+     30254840    1.5704771    0.5923515    0.0813319     -1     -999     -999     -999     -999    0.5876568    0.0047110
+     68926907    1.5495926    0.5839628    0.0814007     -1     -999     -999     -999     -999    0.5778562    0.0050212
+    173119671    1.4890618    0.5809127    0.0690256     -1     -999     -999     -999     -999    0.5762547    0.0051473
+
